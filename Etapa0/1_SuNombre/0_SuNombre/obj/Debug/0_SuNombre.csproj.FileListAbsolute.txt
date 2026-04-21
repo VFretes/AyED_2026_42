@@ -1,0 +1,9 @@
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\bin\Debug\0_SuNombre.exe.config
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\bin\Debug\0_SuNombre.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\bin\Debug\0_SuNombre.pdb
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\obj\Debug\0_SuNombre.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\obj\Debug\0_SuNombre.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\0_SuNombre\0_SuNombre\obj\Debug\0_SuNombre.pdb
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\1_SuNombre\0_SuNombre\bin\Debug\0_SuNombre.exe.config
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\1_SuNombre\0_SuNombre\obj\Debug\0_SuNombre.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\1_SuNombre\0_SuNombre\obj\Debug\0_SuNombre.pdb

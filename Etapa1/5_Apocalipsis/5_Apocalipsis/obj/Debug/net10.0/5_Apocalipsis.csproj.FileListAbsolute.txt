@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\bin\Debug\net10.0\5_Apocalipsis.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\bin\Debug\net10.0\5_Apocalipsis.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\bin\Debug\net10.0\5_Apocalipsis.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\bin\Debug\net10.0\5_Apocalipsis.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\bin\Debug\net10.0\5_Apocalipsis.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\refint\5_Apocalipsis.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\5_Apocalipsis.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\5_Apocalipsis\5_Apocalipsis\obj\Debug\net10.0\ref\5_Apocalipsis.dll

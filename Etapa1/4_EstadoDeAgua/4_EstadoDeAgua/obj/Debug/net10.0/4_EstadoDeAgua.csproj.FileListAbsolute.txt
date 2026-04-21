@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\bin\Debug\net10.0\4_EstadoDeAgua.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\bin\Debug\net10.0\4_EstadoDeAgua.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\bin\Debug\net10.0\4_EstadoDeAgua.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\bin\Debug\net10.0\4_EstadoDeAgua.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\bin\Debug\net10.0\4_EstadoDeAgua.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\refint\4_EstadoDeAgua.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\4_EstadoDeAgua.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\4_EstadoDeAgua\4_EstadoDeAgua\obj\Debug\net10.0\ref\4_EstadoDeAgua.dll

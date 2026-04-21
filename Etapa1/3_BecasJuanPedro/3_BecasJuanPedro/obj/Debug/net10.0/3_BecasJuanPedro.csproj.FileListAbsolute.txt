@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\bin\Debug\net10.0\3_BecasJuanPedro.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\bin\Debug\net10.0\3_BecasJuanPedro.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\bin\Debug\net10.0\3_BecasJuanPedro.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\bin\Debug\net10.0\3_BecasJuanPedro.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\bin\Debug\net10.0\3_BecasJuanPedro.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\refint\3_BecasJuanPedro.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\3_BecasJuanPedro.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\3_BecasJuanPedro\3_BecasJuanPedro\obj\Debug\net10.0\ref\3_BecasJuanPedro.dll

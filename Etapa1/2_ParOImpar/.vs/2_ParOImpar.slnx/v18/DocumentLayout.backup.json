@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D20ED635-962F-4CB2-9DA6-56D0436ADD89}|2_ParOImpar\\2_ParOImpar.csproj|c:\\users\\valen\\onedrive\\documentos\\10_fretesmonges\\etapa1\\2_paroimpar\\2_paroimpar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D20ED635-962F-4CB2-9DA6-56D0436ADD89}|2_ParOImpar\\2_ParOImpar.csproj|solutionrelative:2_paroimpar\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\2_ParOImpar\\Program.cs",
+              "RelativeDocumentMoniker": "2_ParOImpar\\Program.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\2_ParOImpar\\Program.cs",
+              "RelativeToolTip": "2_ParOImpar\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T16:47:40.043Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

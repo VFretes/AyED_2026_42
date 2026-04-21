@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\bin\Debug\net10.0\10_Cumplidos.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\bin\Debug\net10.0\10_Cumplidos.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\bin\Debug\net10.0\10_Cumplidos.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\bin\Debug\net10.0\10_Cumplidos.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\bin\Debug\net10.0\10_Cumplidos.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\refint\10_Cumplidos.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\10_Cumplidos.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_Cumplidos\10_Cumplidos\obj\Debug\net10.0\ref\10_Cumplidos.dll

@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\bin\Debug\net10.0\14_HastaQueSI.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\bin\Debug\net10.0\14_HastaQueSI.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\bin\Debug\net10.0\14_HastaQueSI.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\bin\Debug\net10.0\14_HastaQueSI.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\bin\Debug\net10.0\14_HastaQueSI.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\refint\14_HastaQueSI.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\14_HastaQueSI.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\14_HastaQueSI\14_HastaQueSI\obj\Debug\net10.0\ref\14_HastaQueSI.dll

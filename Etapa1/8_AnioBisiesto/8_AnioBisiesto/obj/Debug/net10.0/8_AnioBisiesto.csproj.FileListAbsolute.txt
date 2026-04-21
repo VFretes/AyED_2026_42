@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\bin\Debug\net10.0\8_AnioBisiesto.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\bin\Debug\net10.0\8_AnioBisiesto.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\bin\Debug\net10.0\8_AnioBisiesto.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\bin\Debug\net10.0\8_AnioBisiesto.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\bin\Debug\net10.0\8_AnioBisiesto.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\refint\8_AnioBisiesto.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\8_AnioBisiesto.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\8_AnioBisiesto\8_AnioBisiesto\obj\Debug\net10.0\ref\8_AnioBisiesto.dll

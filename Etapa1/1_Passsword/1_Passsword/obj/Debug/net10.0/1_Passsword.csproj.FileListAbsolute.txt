@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\bin\Debug\net10.0\1_Passsword.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\bin\Debug\net10.0\1_Passsword.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\bin\Debug\net10.0\1_Passsword.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\bin\Debug\net10.0\1_Passsword.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\bin\Debug\net10.0\1_Passsword.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\refint\1_Passsword.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\1_Passsword.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\1_Passsword\1_Passsword\obj\Debug\net10.0\ref\1_Passsword.dll
