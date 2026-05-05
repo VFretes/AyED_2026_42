@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\valen\\OneDrive\\Desktop\\10_FretesMonges\\Etapa1\\15_Vuelto\\15_Vuelto\\15_Vuelto.csproj",
+      "projectUniqueName": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\15_Vuelto\\15_Vuelto\\15_Vuelto.csproj",
       "projectName": "15_Vuelto",
-      "projectPath": "C:\\Users\\valen\\OneDrive\\Desktop\\10_FretesMonges\\Etapa1\\15_Vuelto\\15_Vuelto\\15_Vuelto.csproj",
+      "projectPath": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\15_Vuelto\\15_Vuelto\\15_Vuelto.csproj",
       "packagesPath": "C:\\Users\\valen\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\valen\\OneDrive\\Desktop\\10_FretesMonges\\Etapa1\\15_Vuelto\\15_Vuelto\\obj\\",
+      "outputPath": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\15_Vuelto\\15_Vuelto\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\valen\\AppData\\Roaming\\NuGet\\NuGet.Config",

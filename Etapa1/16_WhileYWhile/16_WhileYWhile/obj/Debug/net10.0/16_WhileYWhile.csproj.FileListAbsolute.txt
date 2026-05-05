@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\bin\Debug\net10.0\16_WhileYWhile.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\bin\Debug\net10.0\16_WhileYWhile.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\bin\Debug\net10.0\16_WhileYWhile.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\bin\Debug\net10.0\16_WhileYWhile.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\bin\Debug\net10.0\16_WhileYWhile.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\refint\16_WhileYWhile.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\16_WhileYWhile.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\16_WhileYWhile\16_WhileYWhile\obj\Debug\net10.0\ref\16_WhileYWhile.dll

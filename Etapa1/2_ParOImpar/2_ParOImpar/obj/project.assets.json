@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\2_ParOImpar\\2_ParOImpar.csproj",
+      "projectUniqueName": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\2_ParOImpar\\2_ParOImpar\\2_ParOImpar.csproj",
       "projectName": "2_ParOImpar",
-      "projectPath": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\2_ParOImpar\\2_ParOImpar.csproj",
+      "projectPath": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\2_ParOImpar\\2_ParOImpar\\2_ParOImpar.csproj",
       "packagesPath": "C:\\Users\\valen\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\2_ParOImpar\\2_ParOImpar\\obj\\",
+      "outputPath": "C:\\Users\\valen\\Downloads\\10_FretesMonges\\AyED_2026_42-main\\Etapa1\\2_ParOImpar\\2_ParOImpar\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\valen\\AppData\\Roaming\\NuGet\\NuGet.Config",

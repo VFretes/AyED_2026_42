@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\bin\Debug\net10.0\18_SimuladorJuego.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\bin\Debug\net10.0\18_SimuladorJuego.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\bin\Debug\net10.0\18_SimuladorJuego.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\bin\Debug\net10.0\18_SimuladorJuego.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\bin\Debug\net10.0\18_SimuladorJuego.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\refint\18_SimuladorJuego.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\18_SimuladorJuego.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\18_SimuladorJuego\18_SimuladorJuego\obj\Debug\net10.0\ref\18_SimuladorJuego.dll
