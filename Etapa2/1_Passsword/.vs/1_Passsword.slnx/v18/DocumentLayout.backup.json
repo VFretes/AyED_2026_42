@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\1_Passsword\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58D0E998-5287-A272-9C92-25115FC349E1}|1_Passsword\\1_Passsword.csproj|c:\\users\\valen\\onedrive\\documentos\\10_fretesmonges\\etapa1\\1_passsword\\1_passsword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58D0E998-5287-A272-9C92-25115FC349E1}|1_Passsword\\1_Passsword.csproj|solutionrelative:1_passsword\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\1_Passsword\\1_Passsword\\Program.cs",
+              "RelativeDocumentMoniker": "1_Passsword\\Program.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\1_Passsword\\1_Passsword\\Program.cs*",
+              "RelativeToolTip": "1_Passsword\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T12:51:36.502Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\bin\Debug\net10.0\4_PixelDreams.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\bin\Debug\net10.0\4_PixelDreams.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\bin\Debug\net10.0\4_PixelDreams.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\bin\Debug\net10.0\4_PixelDreams.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\bin\Debug\net10.0\4_PixelDreams.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\refint\4_PixelDreams.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\4_PixelDreams.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\4_PixelDreams\4_PixelDreams\obj\Debug\net10.0\ref\4_PixelDreams.dll

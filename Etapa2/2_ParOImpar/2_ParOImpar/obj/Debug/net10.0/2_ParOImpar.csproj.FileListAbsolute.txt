@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\bin\Debug\net10.0\2_ParOImpar.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\bin\Debug\net10.0\2_ParOImpar.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\bin\Debug\net10.0\2_ParOImpar.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\bin\Debug\net10.0\2_ParOImpar.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\bin\Debug\net10.0\2_ParOImpar.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\refint\2_ParOImpar.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\2_ParOImpar.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\2_ParOImpar\2_ParOImpar\obj\Debug\net10.0\ref\2_ParOImpar.dll

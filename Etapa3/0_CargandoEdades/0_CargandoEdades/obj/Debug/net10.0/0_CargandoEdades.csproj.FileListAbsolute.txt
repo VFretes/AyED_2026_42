@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\bin\Debug\net10.0\0_CargandoEdades.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\bin\Debug\net10.0\0_CargandoEdades.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\bin\Debug\net10.0\0_CargandoEdades.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\bin\Debug\net10.0\0_CargandoEdades.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\bin\Debug\net10.0\0_CargandoEdades.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\refint\0_CargandoEdades.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\0_CargandoEdades.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\0_CargandoEdades\0_CargandoEdades\obj\Debug\net10.0\ref\0_CargandoEdades.dll

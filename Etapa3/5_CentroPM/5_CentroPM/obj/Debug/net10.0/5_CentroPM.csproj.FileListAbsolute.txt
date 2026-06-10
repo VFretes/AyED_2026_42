@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\bin\Debug\net10.0\5_CentroPM.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\bin\Debug\net10.0\5_CentroPM.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\bin\Debug\net10.0\5_CentroPM.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\bin\Debug\net10.0\5_CentroPM.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\bin\Debug\net10.0\5_CentroPM.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\refint\5_CentroPM.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\5_CentroPM.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\5_CentroPM\5_CentroPM\obj\Debug\net10.0\ref\5_CentroPM.dll

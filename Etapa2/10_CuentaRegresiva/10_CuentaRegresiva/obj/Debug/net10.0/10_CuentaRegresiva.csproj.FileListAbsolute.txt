@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\bin\Debug\net10.0\10_CuentaRegresiva.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\bin\Debug\net10.0\10_CuentaRegresiva.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\bin\Debug\net10.0\10_CuentaRegresiva.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\bin\Debug\net10.0\10_CuentaRegresiva.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\bin\Debug\net10.0\10_CuentaRegresiva.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\refint\10_CuentaRegresiva.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\10_CuentaRegresiva.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\10_CuentaRegresiva\10_CuentaRegresiva\obj\Debug\net10.0\ref\10_CuentaRegresiva.dll

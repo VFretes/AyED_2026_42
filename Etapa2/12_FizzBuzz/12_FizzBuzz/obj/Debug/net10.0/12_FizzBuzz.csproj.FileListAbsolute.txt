@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\bin\Debug\net10.0\12_FizzBuzz.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\bin\Debug\net10.0\12_FizzBuzz.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\bin\Debug\net10.0\12_FizzBuzz.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\bin\Debug\net10.0\12_FizzBuzz.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\bin\Debug\net10.0\12_FizzBuzz.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\refint\12_FizzBuzz.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\12_FizzBuzz.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\12_FizzBuzz\12_FizzBuzz\obj\Debug\net10.0\ref\12_FizzBuzz.dll

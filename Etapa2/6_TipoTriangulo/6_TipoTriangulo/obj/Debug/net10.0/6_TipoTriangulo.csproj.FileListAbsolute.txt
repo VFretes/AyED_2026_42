@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\bin\Debug\net10.0\6_TipoTriangulo.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\bin\Debug\net10.0\6_TipoTriangulo.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\bin\Debug\net10.0\6_TipoTriangulo.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\bin\Debug\net10.0\6_TipoTriangulo.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\bin\Debug\net10.0\6_TipoTriangulo.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\refint\6_TipoTriangulo.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\6_TipoTriangulo.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\6_TipoTriangulo\6_TipoTriangulo\obj\Debug\net10.0\ref\6_TipoTriangulo.dll

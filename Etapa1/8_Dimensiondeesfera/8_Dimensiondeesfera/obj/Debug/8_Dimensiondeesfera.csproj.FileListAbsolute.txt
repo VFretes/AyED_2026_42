@@ -1,0 +1,8 @@
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\8_Dimensiondeesfera\8_Dimensiondeesfera\bin\Debug\8_Dimensiondeesfera.exe.config
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\8_Dimensiondeesfera\8_Dimensiondeesfera\bin\Debug\8_Dimensiondeesfera.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\8_Dimensiondeesfera\8_Dimensiondeesfera\bin\Debug\8_Dimensiondeesfera.pdb
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\8_Dimensiondeesfera\8_Dimensiondeesfera\obj\Debug\8_Dimensiondeesfera.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\8_Dimensiondeesfera\8_Dimensiondeesfera\obj\Debug\8_Dimensiondeesfera.pdb
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\8_Dimensiondeesfera\8_Dimensiondeesfera\bin\Debug\8_Dimensiondeesfera.exe.config
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\8_Dimensiondeesfera\8_Dimensiondeesfera\obj\Debug\8_Dimensiondeesfera.exe
+C:\Users\Lab AyED\Documents\10_FretesMonges_M\Etapa0\8_Dimensiondeesfera\8_Dimensiondeesfera\obj\Debug\8_Dimensiondeesfera.pdb

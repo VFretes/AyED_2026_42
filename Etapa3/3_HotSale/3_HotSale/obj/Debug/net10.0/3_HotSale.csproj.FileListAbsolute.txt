@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\bin\Debug\net10.0\3_HotSale.exe
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\bin\Debug\net10.0\3_HotSale.deps.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\bin\Debug\net10.0\3_HotSale.runtimeconfig.json
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\bin\Debug\net10.0\3_HotSale.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\bin\Debug\net10.0\3_HotSale.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\refint\3_HotSale.dll
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.pdb
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\3_HotSale.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Desktop\10_FretesMonges\Etapa1\3_HotSale\3_HotSale\obj\Debug\net10.0\ref\3_HotSale.dll

@@ -1,0 +1,14 @@
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\bin\Debug\net10.0\7_MonedasDelNivel.exe
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\bin\Debug\net10.0\7_MonedasDelNivel.deps.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\bin\Debug\net10.0\7_MonedasDelNivel.runtimeconfig.json
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\bin\Debug\net10.0\7_MonedasDelNivel.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\bin\Debug\net10.0\7_MonedasDelNivel.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.AssemblyInfoInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.AssemblyInfo.cs
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.csproj.CoreCompileInputs.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\refint\7_MonedasDelNivel.dll
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.pdb
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\7_MonedasDelNivel.genruntimeconfig.cache
+C:\Users\valen\OneDrive\Documentos\10_FretesMonges\Etapa1\7_MonedasDelNivel\7_MonedasDelNivel\obj\Debug\net10.0\ref\7_MonedasDelNivel.dll

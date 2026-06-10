@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\10_CuentaRegresiva\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B598E61F-BB1F-4EEA-979C-853657694373}|10_CuentaRegresiva\\10_CuentaRegresiva.csproj|c:\\users\\valen\\onedrive\\documentos\\10_fretesmonges\\etapa1\\10_cuentaregresiva\\10_cuentaregresiva\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B598E61F-BB1F-4EEA-979C-853657694373}|10_CuentaRegresiva\\10_CuentaRegresiva.csproj|solutionrelative:10_cuentaregresiva\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\10_CuentaRegresiva\\10_CuentaRegresiva\\Program.cs",
+              "RelativeDocumentMoniker": "10_CuentaRegresiva\\Program.cs",
+              "ToolTip": "C:\\Users\\valen\\OneDrive\\Documentos\\10_FretesMonges\\Etapa1\\10_CuentaRegresiva\\10_CuentaRegresiva\\Program.cs",
+              "RelativeToolTip": "10_CuentaRegresiva\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T19:27:35.299Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
