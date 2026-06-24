@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\bin\Debug\7 - MatrizAleatoria.exe.config
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\bin\Debug\7 - MatrizAleatoria.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\bin\Debug\7 - MatrizAleatoria.pdb
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\obj\Debug\7 - MatrizAleatoria.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\obj\Debug\7 - MatrizAleatoria.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\7 - MatrizAleatoria\7 - MatrizAleatoria\obj\Debug\7 - MatrizAleatoria.pdb

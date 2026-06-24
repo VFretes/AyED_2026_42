@@ -1,0 +1,9 @@
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\bin\Debug\6 - MiPrimerMatriz.exe.config
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\bin\Debug\6 - MiPrimerMatriz.exe
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\bin\Debug\6 - MiPrimerMatriz.pdb
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\obj\Debug\6 - MiPrimerMatriz.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\obj\Debug\6 - MiPrimerMatriz.exe
+C:\Users\Lab AyED\Documents\10_MamaniAri\AyED-2026-41\Etapa 3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\obj\Debug\6 - MiPrimerMatriz.pdb
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\bin\Debug\6 - MiPrimerMatriz.exe.config
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\obj\Debug\6 - MiPrimerMatriz.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\6 - MiPrimerMatriz\6 - MiPrimerMatriz\obj\Debug\6 - MiPrimerMatriz.pdb

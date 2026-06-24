@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\bin\Debug\10 - ObtenerDiagonalPrincipal.exe.config
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\bin\Debug\10 - ObtenerDiagonalPrincipal.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\bin\Debug\10 - ObtenerDiagonalPrincipal.pdb
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\obj\Debug\10 - ObtenerDiagonalPrincipal.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\obj\Debug\10 - ObtenerDiagonalPrincipal.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\10 - ObtenerDiagonalPrincipal\10 - ObtenerDiagonalPrincipal\obj\Debug\10 - ObtenerDiagonalPrincipal.pdb

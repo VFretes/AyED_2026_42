@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\bin\Debug\8 - SumandoMatrices.exe.config
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\bin\Debug\8 - SumandoMatrices.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\bin\Debug\8 - SumandoMatrices.pdb
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\obj\Debug\8 - SumandoMatrices.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\obj\Debug\8 - SumandoMatrices.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\8 - SumandoMatrices\8 - SumandoMatrices\obj\Debug\8 - SumandoMatrices.pdb

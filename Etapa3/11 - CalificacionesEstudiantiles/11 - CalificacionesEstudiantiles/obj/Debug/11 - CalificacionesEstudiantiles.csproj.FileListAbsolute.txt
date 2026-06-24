@@ -1,0 +1,6 @@
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\bin\Debug\11 - CalificacionesEstudiantiles.exe.config
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\bin\Debug\11 - CalificacionesEstudiantiles.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\bin\Debug\11 - CalificacionesEstudiantiles.pdb
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\obj\Debug\11 - CalificacionesEstudiantiles.csprojResolveAssemblyReference.cache
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\obj\Debug\11 - CalificacionesEstudiantiles.exe
+C:\Users\Lab AyED\Documents\10-BalducciLedo_V\AyED-2026-42\Etapa3\11 - CalificacionesEstudiantiles\11 - CalificacionesEstudiantiles\obj\Debug\11 - CalificacionesEstudiantiles.pdb
